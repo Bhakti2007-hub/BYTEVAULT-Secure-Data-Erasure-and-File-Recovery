@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  /* Arctic Data Lab — Mandatory BYTEVAULT Palette */
+  --color-deep-fjord: #101F2A;
+  --color-steel-blue: #244454;
+  --color-mineral-teal: #5C8992;
+  --color-frost-grey: #B8C9C5;
+  --color-arctic-white: #EAF0EC;
+
+  /* Supporting Tokens */
+  --color-pure-white: #FFFFFF;
+  --color-surface-secondary: #F4F7F5;
+  --color-ink-primary: #202B32;
+  --color-ink-muted: #718087;
+  --color-border-lab: #D8E2DF;
+
+  /* Semantic Lab Tones (restrained, derived to harmonize with Arctic Data Lab) */
+  --color-status-ok: #2D6A5B;
+  --color-status-ok-bg: #E2EFEA;
+  --color-status-warn: #8A611C;
+  --color-status-warn-bg: #F6EFE2;
+  --color-status-err: #8F3434;
+  --color-status-err-bg: #F6E5E5;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-arctic-white);
+    color: var(--color-ink-primary);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-arctic-white);
+    color: var(--color-ink-primary);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle engineering grid background for technical inspection frames */
+.lab-grid-surface {
+  background-color: #F4F7F5;
+  background-image:
+    linear-gradient(to right, rgba(36, 68, 84, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 68, 84, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.lab-grid-dark {
+  background-color: #101F2A;
+  background-image:
+    linear-gradient(to right, rgba(184, 201, 197, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 201, 197, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Refined thin scrollbars for workstation tables and hex panes */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAF0EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8C9C5;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5C8992;
+}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Databases & runtime storage
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/uploads/*
+backend/storage/recovery/*
+backend/storage/sandbox/*
+backend/storage/reports/*
+backend/storage/logs/*
+!backend/storage/**/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
