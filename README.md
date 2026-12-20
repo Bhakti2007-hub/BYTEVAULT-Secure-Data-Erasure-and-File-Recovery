@@ -190,7 +190,6 @@ The presence of a module in the interface does not necessarily mean its complete
 
 This project is independently developed and inspired by the problem space of **SIH26149 – Integrated Secure Data Erasure & Advanced File Recovery**, associated with the National Technical Research Organisation (NTRO).
 
-BYTEVAULT is not an official NTRO product and is not affiliated with or endorsed by NTRO.
 
 ## Author
 
